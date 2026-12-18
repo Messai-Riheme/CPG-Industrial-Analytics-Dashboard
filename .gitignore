@@ -1,0 +1,32 @@
+# Confidential company data: never commit raw or processed exports
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.xlsx
+*.xls
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Streamlit secrets (none are used, kept out by principle)
+.streamlit/secrets.toml
+
+# Superseded material kept locally only
+docs/screenshots/previous_design/
+dashboard/views/home.py
+
+# Editors and OS
+.vscode/
+.idea/
+.claude/
+*.log
+Thumbs.db
+.DS_Store
+desktop.ini

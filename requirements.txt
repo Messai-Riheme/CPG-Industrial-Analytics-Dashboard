@@ -1,0 +1,12 @@
+# Runtime (tested with Python 3.12)
+pandas>=2.2,<3
+numpy>=1.26
+openpyxl>=3.1
+pyarrow>=15
+scipy>=1.11
+plotly>=5.20
+# The interface styling targets Streamlit's own element identifiers: keep the tested version
+streamlit==1.44.1
+
+# Tests
+pytest>=8
